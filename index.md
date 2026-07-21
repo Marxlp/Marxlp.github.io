@@ -5,18 +5,16 @@
   将 [方括号] 中的内容替换为你自己的信息。
 ============================================================ -->
 
-<div align="center">
 
 # Hi, I'm Liuping 👋
 
-**[Embodied intelligence Engineer] @[Magic-Lab]**
+**Embodied intelligence Engineer@Magic-Lab**
 
 Toward general-purpose embodied intelligence.
 
 [![Email](https://img.shields.io/badge/Email-your.email%40example.com-blue?style=flat-square&logo=gmail)](mailto:liuping@magiclab.com)
 [![Homepage](https://img.shields.io/badge/Homepage-Home-green?style=flat-square&logo=googlechrome)](https://liuping.github.io)
 
-</div>
 
 ---
 
