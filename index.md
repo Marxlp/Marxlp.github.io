@@ -12,7 +12,7 @@
 
 Toward general-purpose embodied intelligence.
 
-[![Email](https://img.shields.io/badge/Email-your.email%40example.com-blue?style=flat-square&logo=gmail)](mailto:liuping@magiclab.com)
+[![Email](https://img.shields.io/badge/liuping%40emagiclab.com-blue?style=flat-square&logo=gmail)](mailto:liuping@magiclab.com)
 [![Homepage](https://img.shields.io/badge/Homepage-Home-green?style=flat-square&logo=googlechrome)](https://liuping.github.io)
 
 
